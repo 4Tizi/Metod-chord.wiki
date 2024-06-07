@@ -1,3 +1,4 @@
+## DOCKERFILE
 `FROM ubuntu
 RUN apt-get update
 RUN apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools -y
@@ -15,6 +16,6 @@ RUN qmake /root/server/echoServer.pro
 RUN make
 ENTRYPOINT ["./echoServer"]`
 
-Команды для запуска контейнера:
+## Команды для запуска контейнера:
 docker build . username/docker-name:version
 docker run -it username/docker-name:version -p 33333:33333 -h "127.0.0.1"
