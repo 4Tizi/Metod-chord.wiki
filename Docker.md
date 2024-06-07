@@ -1,6 +1,6 @@
 ## DOCKERFILE
-`FROM ubuntu
-RUN apt-get update
+FROM ubuntu
+RUN apt-get update \n
 RUN apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools -y
 RUN apt-get install build-essential -y
 
@@ -14,7 +14,7 @@ COPY *.db /root/server/
 
 RUN qmake /root/server/echoServer.pro
 RUN make
-ENTRYPOINT ["./echoServer"]`
+ENTRYPOINT ["./echoServer"]
 
 ## Команды для запуска контейнера:
 docker build . username/docker-name:version
